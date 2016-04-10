@@ -1,1 +1,3 @@
-Welcome to the MackBot wiki!
+# MackBot Wiki
+
+[Math system](../Math-System)
